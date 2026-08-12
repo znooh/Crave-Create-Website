@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+   <link rel="stylesheet" href="styles.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+   
+
+   <style>
+    
+   </style>
+</head>
+<body>
+
+
+<div class="navbar">
+  <a href="home.html" class="logo">Crave & Create</a>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="appetizers.html">Appetizers</a></li>
+    <li><a href="maincourse.html">Main Course</a></li>
+    <li><a href="desserts.html">Desserts</a></li>
+    <li><a href="our-story.html">Our Story</a></li>
+    <li><a href="making-of.html">Making of</a></li>
+    <li><a href="#" onclick="showSignupForm(); return false;">Sign Up</a></li>
+
+
+  </ul>
+</div>
+
+
+
+  <div class="top-banner" style="background-image: url('images/background.avif'); ">
+  <h1>Welcome to  Crave & Create!</h1>
+  </div>
+
+
+
+  <div class="main">
+    <h2>Welcome, <span id="userName"></span>!</h2>
+
+    <h2>Your go-to place for homemade recipes made with love</h2>
+    <p>Discover simple and delicious recipes from quick appetizers to mouthwatering desserts.<br>
+No matter if you are a beginner or a pro, there will be something for you here!</p>  <br><br>
+    
+
+    
+  <div class="about-us">
+    <h4>About Us</h4>
+    <p>
+      Here at Crave & Create we are determined to make every meal flavorful. Our dishes are simple, delicious, and made with love. Our goal is to make 
+      cooking fun and accessible for everyone.
+
+    </p>
+    <h4 class="menu-title">Our Menu</h4>
+    <p class="menu-subtitle"> Discover our tasty recipes!<br> What would you like to cook today?<br> Click on a category below to begin </p>
+  </div>
+
+  <div class="recipes"> <!--receipes div-->
+
+     <div class="recipe">
+       <a href="appetizers.html"><img src="images/appetizers-main.webp" alt="Appetizers"></a>
+       <p>Appetizers</p>
+     </div>
+
+     <div class="recipe">
+      <a href="maincourse.html"><img src="images/maincourse.jpg" alt="Main Course"></a>
+      <p>Main Course</p>
+     </div>
+
+
+     <div class="recipe">
+      <a href="desserts.html"><img src="images/dessert.jpg" alt="Desserts"></a>
+      <p>Desserts</p>
+     </div>
+      
+  </div>
+  
+</div>
+
+  
+
+  <div class="footer">
+    <h2>Contact us</h2>
+    <p>Email:<a href="mailto:202405307@student.polytechnic.bh">craveandcreate@gmail.com</a>  | Phone:12341234 </p>
+  </div>
+
+
+
+<!--Sign up form-->
+<div id="signupForm" class="signup-container">
+  <div class="signup-box">
+    <h3 style="text-align: center;">Register Your Details</h3>
+    <form>
+        <div class="mb-3">
+            <label for="fname" class="form-label">First Name</label>
+            <input type="text" id="fname" class="form-control" placeholder="Enter Your First Name">
+            <span id="fnameError" class="error-text"></span>
+        </div>
+        <div class="mb-3">
+            <label for="lname" class="form-label">Last Name</label>
+            <input type="text" id="lname" class="form-control" placeholder="Enter Your Last Name">
+            <span id="lnameError" class="error-text"></span>
+        </div>
+        <div class="mb-3">
+            <label for="mobile" class="form-label">Mobile Number</label>
+            <input type="text" id="mobile" class="form-control" placeholder="Enter Your Mobile Number">
+            <span id="mobileError" class="error-text"></span>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="text" id="email" class="form-control" placeholder="Enter Your Email">
+            <span id="emailError" class="error-text"></span>
+        </div>
+        <button class="btn btn-primary w-100 mb-2" onclick="submitForm(); return false;">Submit</button>
+        <button class="btn btn-secondary w-100" onclick="closeSignupForm()">Close</button>
+
+    </form>
+   
+  </div>
+</div>
+
+
+<script src="signup.js"></script>
+</body>
+</html>

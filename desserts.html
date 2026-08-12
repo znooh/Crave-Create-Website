@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <title>Desserts</title>
+</head>
+<body>
+    
+
+<div class="navbar">
+  <a href="home.html" class="logo">Crave & Create</a>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="appetizers.html">Appetizers</a></li>
+    <li><a href="maincourse.html">Main Course</a></li>
+    <li><a href="desserts.html">Desserts</a></li>
+    <li><a href="our-story.html">Our Story</a></li>
+    <li><a href="making-of.html">Making of</a></li>
+  </ul>
+</div>
+
+
+
+
+
+
+<!-- TOP IMAGE BANNER -->
+<div class="top-banner-desserts">Desserts</div>
+
+<h2 class="welcome">Welcome, <span id="userName"></span>!</h2>
+
+
+<section class="categories">
+    <h2 class="section-title">Desserts Categories</h2>
+    <div class="category-container"> 
+      <!-- Bahraini Sweets -->
+        <input type="checkbox" id="bhSweets-popup" class="popup-checkbox">
+        <label for="bhSweets-popup" class="category-box">
+            <img src="images/halwa.jpg" class="category-img">
+            <p>Bahraini Sweets</p>
+        </label>
+        <div class="popup" id="bhsweets-modal">
+            <div class="popup-content">
+                <label for="bhSweets-popup" class="close-popup">×</label>
+                <h2><b>Bahraini Sweets Recipes</b></h2>
+
+                <div class="recipe-block">
+                    <h3>Bahraini Halwa</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <li>1 cup sugar</li>
+                                <li>3 cups water</li>
+                                <li>1/2 cup cornflour</li>
+                                <li>1/2 cup rosewater</li>
+                                <li>1 large pinch saffron</li>
+                                <li>1 1/2 tsp round cardamom</li>
+                                <li>1/2 tsp liquid red food coloring</li>
+                                <li>1 cup roughly chopped nuts (cashew and pistachio)</li>
+                                
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                                <li>Soak saffron in rosewater. Set aside.</li>
+                                <li>In water dissolve the cornstarch. Set aside</li>
+                                <li>In a pan melt the sugar over medium-high heat until it turns light brown</li>
+                                <li>Add the whisked cornstarch-water mixture as soon as all the sugar has melted, stirring constantly with a wooden spoon.</li>
+                                <li>the sugar will solidify; whisk continuously until it dissolves and the mixture is smooth.</li>
+                                <li>Add the oil, cardamom, red food coloring, and saffron-rosewater mixture to the pan. Mix thoroughly.</li>
+                                <li>Cook for 35 to 40 minutes, stirring often over medium heat until the mixture separates from the edges and a ball forms around the wooden spoon.</li>
+                                <li>Add some nuts of your choice then stir.</li>
+                                <li>Into your choosing serving container pour the halwa mixture, spreading it evenly</li>
+                                <li>Decorate with additional nuts on top.</li>
+                                <li>Put it in the refrigerater until it cools then enjoy!</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Moms Cooking Arabia, 2021).</p>
+                        </div>
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/VMQeTnPZNcM" target="_blank">
+                                <img src="images/halwa2.jpg" alt="Bahraini Halwa">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-block">
+                    <h3>Rangina</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <li>Fresh dates (preferably soft rutab stage dates)</li>
+                                <li>All-purpose flour</li>
+                                <li>Butter</li>
+                                <li>Ground cardamom</li>
+                                <li>Ground cinnamon</li>
+                                <li>Oil to pan fry</li>
+                                <li>Nuts</li>
+                            </ul> 
+                            <h4>Directions</h4>
+                            <ul>
+                                <li>Wash the dates and remove the seeds then arrange them in serve plate</li>
+                                <li>In a soucepan over medium heat for about 4-5min add the flour and stir continuously until it changes into a golden color.</li>
+                                <li>Lower the heat and butter to the toasted flour and stir for 2-3min until it forms into a rich, thick souce.</li>
+                                <li>Add a pinch of cardamom and cinnamon and stir.</li>
+                                <li>Pour the warm flour mixture over the dates evenly with a spoon.</li>
+                                <li>For decoration you can sprinkle cinnamonor cardamom and chopped nut on top.</li>
+                                <li>Then serve and enjoy!</li>
+                            </ul>
+                        </div>
+                        <div class="recipe-popup-img">
+                           <a href="https://www.tiktok.com/@shaikhat.bh/video/7395496578305346817?is_from_webapp=1&sender_device=pc">
+                            <img src="images/rangina.jpg" alt="rangina">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Traditional Bahraini pancakes</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>2 eggs</li>
+                            <li>1 cup white flour</li>
+                            <li>3/4 cup fresh milk</li>
+                            <li>1/4 cup rose water and saffron</li>
+                            <li>2 tbsp sugar</li>
+                            <li>1/2 tsp ground cardamom</li>
+                            <li>Vegetable oil</li>
+                            </ul>
+                            <ul>
+                            <li><b>Sugar mix:</b></li>
+                            <li>1/4 cup coarse sugar</li>
+                            <li>1/2 tsp cinnamon</li>
+                            <li>1/2 tsp ground cardamom</li>
+                            </ul>
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Beat eggs, sugar, and ground cardamom until smooth. Stir in saffron and rose water.</li>
+                            <li>Add flour gradually and mix thoroughly. Then add milk and stir until thick.</li>
+                            <li>Preheat a small frying pan, add a little oil, and pour a thin layer of batter while rotating the pan to form disk-shaped bread.</li>
+                            <li>Flip the bread, sprinkle with the sugar mixture, and serve.</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(chefhayaaldhaen, 2021)</p>
+                            <p style="font-size: xx-small;">chefhayaaldhaen. (2021, Jan 14). قرص الطابي بطريقة شيف هيا الظاعن [bahraini pancakes by chef haya ] <a href=https://www.youtube.com/watch?v=FyniV9ENX2s>https://www.youtube.com/watch?v=FyniV9ENX2s</a></p>
+                            <p style="font-size: xx-small;">Moms Cooking Arabia. (2021). Bahraini Halwa Recipe <a href=https://www.youtube.com/watch?v=VMQeTnPZNcM>https://www.youtube.com/watch?v=VMQeTnPZNcM </a>
+
+                        </div>
+                        <div class="recipe-popup-img">
+                           <a href="https://youtu.be/FyniV9ENX2s?si=xertRENU3oI0yRqX">
+                            <img src="images/qrsAltabay.jpg" alt="Traditional Bahraini pancakes">
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+        
+            </div>
+        </div>
+
+        <!-- CAKES -->
+        <input type="checkbox" id="Cakes-popup" class="popup-checkbox">
+        <label for="Cakes-popup" class="category-box">
+            <img src="images/Strawberry.jpg" class="category-img">
+            <p>Cakes</p>
+        </label>
+        <div class="popup" id="Cakes-modal">
+            <div class="popup-content">
+                <label for="Cakes-popup" class="close-popup">×</label>
+                <h2><b>Cakes Recipes</b></h2>
+        <div class="recipe-block">
+                    <h3>Mixed Berry Cheesecake</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                              <li><b>The crust:</b></li>
+                                <li>1 1/2 cups graham cracker crumbs</li>
+                                <li>1/2 cup unsalted butter, melted</li>
+                                <li>1/4 cup sugar</li>
+                                <li><b>Cheesecake filling:</b></li>
+                                <li>4 (8 oz) packages cream cheese, softened</li>
+                                <li>1 cup sugar</li>
+                                <li>1 tsp vanilla extract</li>
+                                <li>4 large eggs</li>
+                                <li>1 cup sour cream</li>
+                                <li>1/4 cup all-purpose flour</li>
+                                <li><b>Mixed berry topping:</b></li>
+                                <li>2 cups mixed berries (strawberries, blueberries, raspberries)</li>
+                                <li>1/4 cup sugar</li>
+                                <li>1 tbsp cornstarch</li>
+                                <li>2 tbsp water</li>
+                                <li>1 tsp lemon juice</li>
+                                
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                                <li>Preheat oven to 325°F (165°C).</li>
+                                <li><b>Prepare the crust:</b></li>
+                                <li>Mix crumbs and melted butter with sugar.</li>
+                                <li>Press into the bottom of a 9-inch springform pan.</li>
+                                <li>Bake for 10min then cool.</li>
+                                <li><b>Filling:</b></li>
+                                <li>Smoothly beat the cream cheese.</li>
+                                <li>Put sugar and vanilla then mix well</li>
+                                <li>Add eggs one at a time while mixing</li>
+                                <li>Add the flour and sour cream and stir.</li>
+                                <li><b>Bake cheesecake</b></li>
+                                <li>Pour filling over cooled crust.</li>
+                                <li>Bake for 55-60min until set then turn off oven and leave it inside for 1 hour</li>
+                                <li><b>Topping:</b></li>
+                                <li>In a saucepan combine mixed berries, sugar, cornstarch, water, and lemon juice.</li>
+                                <li>Cook over medium heat until thickened.</li>
+                                <li>Cover the chilled cheesecake with the berry topping.</li>
+                                <li>Put it in the refrigerater until it cools then enjoy!</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(THE KITHCEN BOY, 2021)</p>
+                        </div>
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/AhYg3snN45I?si=nXisN_mX2FvLSiiJ" target="_blank">
+                                <img src="images/cheesecake.jpg" alt="mixed berry cheesecake">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+             <div class="recipe-block">
+                    <h3>strawberry chiffon cake</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                              <li><b>Chiffon cake:</b></li>
+                                <li>5 large egg whites</li>
+                                <li>1/4 tsp cream of tartar (or a little of lemon juice/vineger)</li>
+                                <li>120 g granulated sugar (divided — e.g. 100 g + 20 g)</li>
+                                <li>5 large egg yolks</li>
+                                <li>60 g milk (or whole milk)</li>
+                                <li>50 g neutral-flavored oil (e.g. vegetable oil)</li>
+                                <li>1 tsp vanilla extract (optional but adds flavor)</li>
+                                <li>100 g cake flour (sifted)</li>
+                                <li>1 tsp baking powder</li>
+                                <li><b>Whipped cream filling:</b></li>
+                                <li>400g cold heavy cream/ whipping cream</li>
+                                <li>40g powdered sugar</li>
+                                <li>1 tbsp vanilla extract</li>
+                                <li><b>Strawberry topping:</b></li>
+                                <li>200g fresh strawberries (hulled and sliced)</li> 
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                                <li>Preheat oven to 350°F (175°C).</li>
+                                <li>Line the bottoms of two to three round cake pans (or one tall cake pan) with parchment paper; do not oil the sides</li>
+                                <li><b>Meringue: </b>whisk the egg whites and cream of tartar together in a clean bowl until foamy. Then, gradually add the sugar and whisk until firm, glossy peaks form.</li>
+                                <li>Mix the egg yolks, milk, oil, and vanilla (if using) in a separate bowl. Next, sift in the flour and baking powder and stir just until incorporated.</li>
+                                <li>To lighten the yolk batter, gently fold in about one-third of the meringue. Then, carefully fold in the remaining meringue, being careful not to deflate the batter. Fold using a spatula until there are no more white streaks.</li>
+                                <li>Fill the prepared pan or pans with the batter. Bake for 45 to 55 minutes for a thicker cake, or about 25 minutes each layer if using multiple pans, or until the cake is set and bounces back when lightly touched.</li>
+                                <li>After taking the cake out of the oven, flip it over and allow it to cool completely before taking it out of the pan. This keeps the structure's airiness intact.</li>
+                                <li>Beat the chilled cream until medium-stiff peaks form, adding powdered sugar and vanilla if desired.</li>
+                                <li>Cut the chilled cake into two or three layers.</li>
+                                <li> Spread a thick layer of whipped cream on each layer, top with chopped strawberries, and then build the subsequent layer of cake on top.</li>
+                                <li>Repeat the last thre steps.</li>
+                                <li>Cover the outside of the cake with whipped cream and decorate the top with strawberries.</li>
+                                <li>Put it in the refrigerater until it cools then enjoy!</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Ng, 2023)</p>
+
+                        </div>
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/ZzUa3MLLVHY?si=F-09FI4NY8zXu90R" target="_blank">
+                                <img src="images/chiffoncake.jpg" alt="strawberry chiffon cake">
+                            </a>
+                        </div>
+                    </div>
+                </div>   
+             <div class="recipe-block">
+                    <h3>Matilda cake</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <ul>
+                                    <li><b>cake:</b></li>
+                                <li>125 ml full-fat milk + 1 tbsp vinegar (or use buttermilk directly)</li>
+                                <li>120 g all-purpose flour</li>
+                                <li>100 g white sugar + 100 g brown sugar</li>
+                                <li>1 tsp baking powder + ¾ tsp baking soda + ½ tsp salt</li>
+                                <li>~38 g cocoa powder</li>
+                                <li>1 tsp coffee powder (optional — enhances chocolate flavor)</li>
+                                <li>1 egg</li>
+                                <li>60 ml neutral oil (e.g. vegetable oil)</li>
+                                <li>1 tsp vanilla essence/extract</li>
+                                <li>125 ml boiling water</li>
+                                <li><b>Dark Chocolate Ganache (filling between layers)</b></li>
+                                <li>200 g dark chocolate</li>
+                                <li>200 ml liquid whipping cream (or heavy cream)</li>
+                                <li><b>Milk Chocolate Ganache (pour-over top, optional “drip” effect)</b></li>
+                                <li>150 g milk chocolate</li>
+                                <li>300 ml liquid whipping cream</li>
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                                <li><b>Preparation & Buttermilk</b> — Preheat the oven to 170 °C (about 340 °F). Create buttermilk by mixing milk and vinegar; allow it to sit for a few minutes.</li>
+                                <li><b>Combine Dry Ingredients</b> — In a bowl, mix together the flour, cocoa powder, baking powder, baking soda, salt, and optional coffee powder.</li>
+                                <li><b>Add Wet Ingredients</b> — Combine the sugars, egg, oil, vanilla, and buttermilk with the dry mixture; stir until well mixed.</li>
+                                <li><b>Incorporate Boiling Water</b> — Gradually whisk in boiling water, which will help keep the cake moist and enhance the chocolate flavor.</li>
+                                <li><b>Baking</b> — Transfer the batter into cake pans and bake for approximately 20-30 minutes, or until a toothpick comes out clean.</li>
+                                <li><b>Make Dark Ganache (Filling)</b> — Heat the cream until just before boiling, pour it over the chopped dark chocolate, wait a minute, then whisk until smooth. Allow it to cool.</li>
+                                <li><b>Prepare Milk Chocolate Ganache (Optional Topping)</b> — Follow the same method as above, using milk chocolate and cream.</li>
+                                <li><b>Assemble the Cake</b> — Cut the cake into layers and spread a generous amount of dark ganache between each layer.</li>
+                                <li><b>Finish and Decorate</b> — Pour the milk chocolate ganache over the top for a glossy finish (the classic "Matilda cake" appearance).</li>
+                                <li><b>Chill and Serve</b> — Allow the cake to set slightly (the ganache will firm up), then serve.</li>
+                            </ul>
+                            <P style="font-size: xx-small;">(Lewis, 2024)</P>
+                            <p style="font-size: xx-small;">Lewis, C. (2024, April 23). Matilda's chocolate cake. Chenée Today. <a href=https://cheneetoday.com/matildas-chocolate-cake/ target="_blank">https://cheneetoday.com/matildas-chocolate-cake/</a></p>
+<p style="font-size: xx-small;">Ng, G. (2023, March 16). Strawberry chiffon cake. Teak & Thyme. <a href=https://teakandthyme.com/strawberry-chiffon-cake/>https://teakandthyme.com/strawberry-chiffon-cake/</a></p>
+                            <p style="font-size: xx-small;">THE KITHCEN BOY. (2021). Berries Cheesecake | Recipe | Tasty | Beeren mix - Topfenkuchen | Rezepte | Schnell [Video]. YouTube. <a href=https://www.youtube.com/watch?v=AhYg3snN45I>https://www.youtube.com/watch?v=AhYg3snN45I</a></p>
+    
+                        </div>
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/PrlWYeIkOpg?si=vp5Mar9xn4HzgioC" target="_blank">
+                                <img src="images/Matilda-cake.jpg" alt="Matilda cake">
+                            </a>
+                        </div>
+                    </div>
+                </div> 
+
+            </div>  
+        </div>
+    <!-- PASTRIES -->
+        <input type="checkbox" id="Pastries-popup" class="popup-checkbox">
+        <label for="Pastries-popup" class="category-box">
+            <img src="images/puff.jpg" class="category-img">
+            <p>Pastries</p>
+        </label>
+        <div class="popup" id="Pastries-modal">
+            <div class="popup-content">
+                <label for="Pastries-popup" class="close-popup">×</label>
+                <h2><b>Pastries Recipes</b></h2> 
+                <div class="recipe-block">
+                    <h3>Mix Berries Custard Puff</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>1 sheet puff pastry</li>
+                            <li>300 ml milk</li>
+                            <li>2 egg yolks</li>
+                            <li>80 g sugar</li>
+                            <li>1 teaspoon vanilla sugar</li>
+                            <li>20 g flour</li>
+                            <li>20 g corn starch</li>
+                            <li>30 g butter</li>
+                            <li>Berries for topping</li>
+                            <li><b>For brushing:</b></li>
+                            <li>1 egg yolk</li>
+                            <li>2 tablespoons milk</li>
+                            <li>1/2 teaspoon vanilla sugar</li>
+                            </ul>
+                                
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Heat the milk until it starts to simmer.</li>
+                            <li>In a separate bowl, whisk the egg yolks, sugar, and vanilla sugar until the mixture is light and fluffy. Add the flour and corn starch, mixing thoroughly. Gradually incorporate the hot milk while whisking until everything is well combined. Strain the mixture to remove any lumps. Place it on the heat and, while whisking continuously, bring it to a gentle boil until it thickens. Remove from heat, add the butter, and whisk until fully combined. Transfer to a bowl, cover with plastic wrap, and refrigerate for 1-2 hours.</li>
+                            <li>Use a cutter to slice the puff pastry into round shapes. For half of these circles, use a smaller cutter to create holes in the center. Remove the smaller circles and layer the two types of circles as shown in the video. Brush the top with a mixture of egg yolk, milk, and vanilla sugar.</li>
+                            <li>Bake in an oven preheated to 180 °C (350 °F) for about 20 minutes, or until they turn golden brown.</li>
+                            <li>Either take off the center layer or gently indent the center to create a space for the creamy filling. Dust with powdered sugar and pipe the custard into the center. Garnish with your choice of berries.</li>
+                            <li>Enjoy your delicious creation!</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(TastefulTales, 2024)</p>
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/XbY56NmXWEY?si=idb1SWomX_H2X-nr" target="_blank">
+                                <img src="images/berryPuff.jpg" alt="Mix Berries Custard Puff">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Eggless mini tart</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>Fruits for topping</li>
+                            <li>Eggless Pastry Cream:</li>
+                            <ul>
+                                <li>½ cup water</li>
+                                <li>½ cup (60 g) full cream milk</li>
+                                <li>½ cup (115 g) sugar (fine or castor)</li>
+                                <li>¼ cup (60 g) cream cheese</li>
+                                <li>2 ½ tbsp corn starch</li>
+                                <li>¼ tsp salt</li>
+                                <li>Pinch of turmeric powder or 2 drops of yellow food coloring</li>
+                                <li>1 tsp lemon juice</li>
+                                <li>1 tsp vanilla extract</li>
+                            </ul>
+                        </ul>
+                        <ul>
+                            <li>Eggless Pastry Tart:</li>
+                            <ul>
+                                <li>¼ cup (60 g) cold butter</li>
+                                <li>1 tbsp powdered sugar</li>
+                                <li>1 cup (125 g) all-purpose flour</li>
+                                <li>¼ tsp salt</li>
+                                <li>2 tbsp cold water</li>
+                            </ul>
+                        </ul>
+                        
+                            <h4>Directions</h4>
+                            <ul>
+                            <li><strong>Eggless Pastry Cream</strong>
+                                <ul>
+                                <li>Mix water, milk, sugar, and cream cheese in a pot.</li>
+                                <li>Mix cornstarch, turmeric (or food coloring), and salt in another bowl, then add to the pot.</li>
+                                <li>Stir until smooth, then cook on low heat until thick.</li>
+                                <li>Remove from heat, add lemon juice and vanilla, and strain.</li>
+                                <li>Cover with cling film touching the surface and chill for 1 hour or more.</li>
+                                </ul>
+                            </li>
+
+                            <li><strong>Eggless Pastry Tart</strong>
+                                <ul>
+                                <li>Blend butter, powdered sugar, flour, and salt until sandy.</li>
+                                <li>Add cold water and blend again until it forms a dough.</li>
+                                <li>Roll dough between two parchment sheets to 3-4 mm thick.</li>
+                                <li>Chill for 2 hours or overnight.</li>
+                                <li>Cut dough to fit your mould and press it in.</li>
+                                <li>Poke holes with a fork.</li>
+                                <li>Place weights (beans in cupcake liners).</li>
+                                <li>Bake at 160°C/320°F for 10 min, remove weights, then bake 10-12 min more.</li>
+                                <li>Fill with pastry cream, add whipped cream (optional), and top with fruits.</li>
+                                </ul>
+                            </li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Gracious Treatz, 2023)</p>                
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/AAv-xy0rnfQ?si=WVUcEPrKwrlf5NME" target="_blank">
+                                <img src="images/MiniFruitTarts.jpg" alt="Eggless mini tart">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Pain au chocolat</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>Flour</li>
+                            <li>Sugar</li>
+                            <li>Salt</li>
+                            <li>Instant yeast</li>
+                            <li>Butter (for dough)</li>
+                            <li>Water</li>
+                            <li>Milk</li>
+                            <li>Butter (for butter block)</li>
+                            <li>Chocolate sticks (for filling)</li>
+                            <li>Egg (for egg wash)</li>
+                            <li>Cream (for egg wash)</li>
+                            </ul>
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Mix flour, sugar, salt, and yeast.</li>
+                            <li>Add butter, water, and milk; knead until soft.</li>
+                            <li>Let dough rise 1 1/2 hours, then chill overnight.</li>
+                            <li>Make a butter block between parchment sheets.</li>
+                            <li>Roll dough, wrap it around the butter, and seal.</li>
+                            <li>Roll and fold (double fold), chill 30 minutes.</li>
+                            <li>Roll and fold again (single fold), rest overnight.</li>
+                            <li>Roll out, cut strips, stack, and freeze briefly.</li>
+                            <li>Cut chocolate sticks; roll dough around them.</li>
+                            <li>Proof until slightly puffy.</li>
+                            <li>Brush with egg wash and bake at 360°F for 20 minutes.</li>
+                            </ul> 
+                            <p style="font-size: xx-small;">(Gulzar, 2021)</p>
+<p style="font-size: xx-small;">GRACIOUS TREATZ. (2023). Eggless tart with pastry cream & fruit. Bake With Love. <a href=https://gracioustreatz.wixsite.com/bakewithlove/eggless-tart-with-pastry-cream-frui>https://gracioustreatz.wixsite.com/bakewithlove/eggless-tart-with-pastry-cream-frui
+</a>
+</p>
+<p style="font-size: xx-small;">Gulzar, H. (2021, December 6). How to make pain au chocolat at home (chocolatine) [Video]. YouTube. <a href=https://www.youtube.com/watch?v=79BRLkeyipk>https://www.youtube.com/watch?v=79BRLkeyipk</a></p>
+<p style="font-size: xx-small;">TastefulTales. (2024, May 10). Mix berries custard puff | Easy & Delicious | Recipe | Tasteful Tales. YouTube. <a href=https://www.youtube.com/watch?v=XbY56NmXWEY>https://www.youtube.com/watch?v=XbY56NmXWEY</a></p>
+
+                        </div>
+               
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/79BRLkeyipk?si=DuO1WTrQ6e1Vk6O0" target="_blank">
+                                <img src="images/Pain au chocolat.jpg" alt="Pain au chocolat">
+                            </a>
+                        </div>
+                    </div>
+                </div>     
+        </div>       
+       </div>
+
+       <!-- Cookies -->
+        <input type="checkbox" id="Cookies-popup" class="popup-checkbox">
+        <label for="Cookies-popup" class="category-box">
+            <img src="images/cookies.jpg" class="category-img">
+            <p>Cookies/Biscuits</p>
+        </label>
+        <div class="popup" id="Cookies-modal">
+            <div class="popup-content">
+                <label for="Cookies-popup" class="close-popup">×</label>
+                <h2><b>Cookies/Biscuits Recipes</b></h2> 
+                <div class="recipe-block">
+                    <h3>Chocolate Chip Cookies</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>100g unsalted butter</li>
+                            <li>80g sugar</li>
+                            <li>1g salt</li>
+                            <li>1 egg</li>
+                            <li>Vanilla</li>
+                            <li>160g flour</li>
+                            <li>3g baking powder</li>
+                            <li>100g chocolate + 20g extra</li>
+                            <li>50g nuts</li>
+                            </ul>
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Cream butter, sugar, and salt.</li>
+                            <li>Add the egg and vanilla; mix well.</li>
+                            <li>Add flour and baking powder; mix to form a dough.</li>
+                            <li>Stir in 100g chocolate and nuts.</li>
+                            <li>Shape the dough into cookies.</li>
+                            <li>Add the extra 20g chocolate on top.</li>
+                            <li>Bake at 190°C for 13-14 minutes.</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Emojoie, 2023)</p>
+
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/lJ7Ec3bKrxM?si=J8gJ_ncAwmYp4DDB" target="_blank">
+                                <img src="images/chocochipcookies.jpg" alt="Chocolate Chip Cookies">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Heart Jam Cookies</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>110g (1/2 cup) unsalted butter, softened</li>
+                            <li>60g (1/4 cup + 2 Tbsp) icing sugar</li>
+                            <li>1 egg yolk</li>
+                            <li>5g (1 tsp) vanilla extract</li>
+                            <li>Pinch of salt</li>
+                            <li>150g (1 cup + 1 Tbsp) cake flour</li>
+                            <li>Strawberry jam</li>
+                            </ul>
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Preheat the oven to 160°C (320°F). Place the jam into a piping bag.</li>
+                            <li>Mix softened unsalted butter and icing sugar in a bowl. Add egg yolk, vanilla extract, and salt, then mix well. Add sifted cake flour and combine.</li>
+                            <li>Take 1/2-1 tablespoon of dough and roll into a ball. Flatten the top gently and press a heart shape in the center. Fill the heart with jam.</li>
+                            <li>Bake for 14-16 minutes at 160°C (320°F).</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(SweetHailey, 2021)</p>
+                      </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/LbtCUvX02aY?si=LCdPwT8D3EqoabIH" target="_blank">
+                                <img src="images/heartjamcookies.jpg" alt="Heart Jam Cookies">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Brownie cookies</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <li>50 g egg</li>
+                                <li>60 g muscovado sugar (can be replaced with brown sugar)</li>
+                                <li>1 g salt</li>
+                                <li>120 g dark chocolate</li>
+                                <li>30 g butter</li>
+                                <li>40 g all-purpose flour</li>
+                                <li>2 g baking soda</li>
+                                <li>2 g vanilla extract</li>
+                                <li>30 g cacao nibs</li>
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Melt dark chocolate and butter in a water bath or microwave. Let it cool slightly before use.</li>
+                            <li>Whisk eggs, muscovado sugar, salt, and vanilla for 1-2 minutes until slightly pale.</li>
+                            <li>Slowly mix melted chocolate into the egg mixture.</li>
+                            <li>Sift in baking soda and flour, mix gently.</li>
+                            <li>Add cacao nibs and mix with a spatula. Chill batter if needed.</li>
+                            <li>Scoop dough (≈5cm diameter) onto baking pan. Wet hands lightly to shape if desired.</li>
+                            <li>Bake at 180°C for 9-10 minutes. Let cookies cool completely in the pan.</li>
+                            </ul> 
+                            <p style="font-size: xx-small;">(Bakes, 2022)</p>
+           <p style="font-size: xx-small;">Bakes, S. (2022, February 14). Fudgy brownie cookies. Sweet and Savoury by Shinee. <a href=https://sweetandsavourybyshinee.com/fudgy-brownie-cookies/ target="_blank">https://sweetandsavourybyshinee.com/fudgy-brownie-cookies/</a></p>
+<p style="font-size: xx-small;">Emojoie. (2023, July 1). The Best soft chocolate chip cookies recipe [Video]. YouTube. <a href=https://www.youtube.com/watch?v=lJ7Ec3bKrxM>https://www.youtube.com/watch?v=lJ7Ec3bKrxM</a></p>
+  <p style="font-size: xx-small;">SweetHailey. (2021, September 28). Pinterest Heart Jam Cookies 🧡❤️ 핀터레스트 하트 잼 쿠키 [Video]. YouTube.  <a href=https://www.youtube.com/watch?v=LbtCUvX02aY>https://www.youtube.com/watch?v=LbtCUvX02aY</a></p>
+                        </div>          
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/DYYezSvIjzU?si=QZKCJj3Q7YASPJdf" target="_blank">
+                                <img src="images/BrownieCookies.jpg" alt="Brownie cookies">
+                            </a>
+                        </div>
+                    </div>
+                </div>     
+        </div>       
+       </div>
+       
+       <!-- Ice Cream -->
+        <input type="checkbox" id="icecream-popup" class="popup-checkbox">
+        <label for="icecream-popup" class="category-box">
+            <img src="images/icecreamj.jpg" class="category-img">
+            <p>Ice Cream</p>
+        </label>
+        <div class="popup" id="icecream-modal">
+            <div class="popup-content">
+                <label for="icecream-popup" class="close-popup">×</label>
+                <h2><b>Ice Cream Recipes</b></h2> 
+                <div class="recipe-block">
+                    <h3>Cookies and cream Ice cream sandwich</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>600 g whole Oreo cookies (about 50 cookies)</li>
+                            <li>170 g unsalted butter, melted</li>
+                            <li>500 g heavy cream</li>
+                            <li>1 tablespoon vanilla extract</li>
+                            <li>150 g condensed milk</li>
+                            </ul>
+
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Line a 9x9" pan with parchment paper.</li>
+                            <li>Crush Oreos; set aside 100g for the ice cream layer.</li>
+                            <li>Mix remaining crumbs with melted butter and press half into the pan. Chill.</li>
+                            <li>Whip cream with vanilla, fold in condensed milk and reserved crumbs.</li>
+                            <li>Spread cream over crust and freeze 1-2 hours.</li>
+                            <li>Top with remaining crust, press lightly, and freeze 6+ hours or overnight.</li>
+                            <li>Slice into 8 pieces with a hot knife and serve.</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Ng, 2023)</p>
+</div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/PFaIzvS6pUI?si=9MeOVHViATOijY0Z" target="_blank">
+                                <img src="images/Oreo Ice Cream Sandwiches.jpg" alt="Cookies and cream Ice cream sandwich">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Blueberries Ice cream</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>14oz (400g) Blueberries, fresh or frozen</li>
+                            <li>1 can (14oz/400g) Sweetened condensed milk</li>
+                            <li>2 cups (480ml) Heavy cream, cold</li>
+                            <li>1/2 teaspoon Vanilla bean paste (optional)</li>
+                            </ul>
+
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Rinse the blueberries if using fresh, or thaw slightly if using frozen.</li>
+                            <li>Blend the blueberries into a smooth puree and set aside.</li>
+                            <li>In a large bowl, mix the sweetened condensed milk with the vanilla bean paste.</li>
+                            <li>In a separate bowl, whip the cold heavy cream to stiff peaks.</li>
+                            <li>Gently fold the whipped cream into the condensed milk mixture.</li>
+                            <li>Add the blueberry puree and fold until fully combined.</li>
+                            <li>Transfer the mixture to a freezer-safe container.</li>
+                            <li>Cover and freeze for at least 6 hours or until firm.</li>
+                            <li>Scoop and serve once frozen.</li>
+                            </ul>
+<p style="font-size: xx-small;">(The Cooking Foodie, 2020)</p>
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/Of5c9QQKZtI?si=dZhTI0AOohCNFwCj" target="_blank">
+                                <img src="images/BlueberryIceCream.jpg" alt="Blueberries Ice cream">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Healthy Piña Colada Ice Cream</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <li>3 cups frozen pineapple chunks (about 500g)</li>
+                                <li>juice of 1 lime</li>
+                                <li>1/4 cup canned coconut milk (60 ml)</li>
+                            </ul>
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>In a blender, combine all the ingredients and process until smooth.</li>
+                            <li>Serve right away.</li>
+                            </ul>
+
+<p style="font-size: xx-small;">(fitfoodieselma, 2024)</p>
+<p>fitfoodieselma. (2024, June 17). 3-ingredient healthy piña colada ice cream [Short]. YouTube. <a href="//youtube.com/shorts/7TjuD359aXs?si=uXD6vQ-8OUYonH6I">//youtube.com/shorts/7TjuD359aXs?si=uXD6vQ-8OUYonH6I</a></p>
+<p style="font-size: xx-small;">Ng, G. (2023, July 12). Oreo ice cream sandwiches. Teak & Thyme. <a href=https://teakandthyme.com/oreo-ice-cream-sandwiches/>https://teakandthyme.com/oreo-ice-cream-sandwiches/</a></p>
+<p style="font-size: xx-small;">The Cooking Foodie. (2020, July 21). Blueberry ice cream. The Cooking Foodie. <a href=https://thecookingfoodie.com/recipe/blueberry-ice-cream/>https://thecookingfoodie.com/recipe/blueberry-ice-cream/</a></p>
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtube.com/shorts/7TjuD359aXs?si=kUkz6M8hDzMDyVZe" target="_blank">
+                                <img src="images/pinacoladaucecream.jpg" alt="Healthy Piña Colada Ice Cream">
+                            </a>
+                        </div>
+                    </div>
+                </div>     
+        </div>       
+       </div>
+
+       <!-- International desserts -->
+        <input type="checkbox" id="interD-popup" class="popup-checkbox">
+        <label for="interD-popup" class="category-box">
+            <img src="images/interdess.jpg" class="category-img">
+            <p>International desserts</p>
+        </label>
+        <div class="popup" id="interD-modal">
+            <div class="popup-content">
+                <label for="interD-popup" class="close-popup">×</label>
+                <h2><b>International desserts Recipes</b></h2> 
+                <div class="recipe-block">
+                    <h3>Japanese mango mochi</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <li><b>Mochi:</b></li>
+                            <li>110 g glutinous rice flour</li>
+                            <li>30 g cornstarch</li>
+                            <li>40 g granulated sugar</li>
+                            <li>185 ml milk</li>
+                            <li>15 g unsalted butter</li>
+                            <li>10 g pumpkin powder</li>
+                            </ul>
+
+                            <ul>
+                                <li><b>Filling:</b></li>
+                            <li>300 ml heavy cream</li>
+                            <li>30 g granulated sugar</li>
+                            <li>Fresh mango cubes</li>
+                            </ul>
+
+
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Mix glutinous rice flour, cornstarch, sugar, pumpkin powder, and milk in a microwave-safe bowl until smooth.</li>
+                            <li>Sift, cover with plastic wrap, poke holes, and steam 20-30 minutes or microwave 3 minutes until it becomes a translucent dough.</li>
+                            <li>Transfer dough to a mixer, add butter, and mix until soft and stretchy.</li>
+                            <li>Whip heavy cream and sugar to stiff peaks, place in a piping bag, and chill.</li>
+                            <li>Dust surface with cooked glutinous rice flour. Divide dough into 6 pieces and flatten into circles.</li>
+                            <li>Add cream and mango cubes, wrap into balls, place in cupcake liners.</li>
+                            <li>Chill for 30 minutes before serving.</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Jessica, 2024)</p>
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/X6M1v1DMzgg?si=WmaMFQTZ5a7Vi59I" target="_blank">
+                                <img src="images/MnagoMochi.jpg" alt="Japanese mango mochi">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>kunafa</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                                <li><b>Syrup:</b></li>
+                            <li>1 cup (240ml) water</li>
+                            <li>1/2 cup + 2 tablespoons (125g) sugar</li>
+                            <li>1/2 teaspoon rose water</li>
+                            <li>1 teaspoon lemon juice</li>
+                            </ul>
+
+                            <ul>
+                            <li><b>Pastry:</b></li>    
+                            <li>12oz (340g) kataifi (kadayif)</li>
+                            <li>2/3 cup (155g) unsalted butter, melted (plus extra for frying)</li>
+                            </ul>
+
+                            <ul>
+                                <li><b>Filling:</b></li>
+                            <li>5oz (140g) fresh ricotta cheese</li>
+                            <li>5oz (140g) freshly grated mozzarella cheese</li>
+                            </ul>
+
+                            <ul>
+                                <li><b>Garnish:</b></li>
+                            <li>1/4 cup (30g) crushed pistachios</li>
+                            </ul>
+
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Make syrup: Boil water and sugar until dissolved, then simmer 5-6 minutes. Add lemon juice and rose water. Let cool completely.</li>
+                            <li>Prepare kataifi: Thaw if frozen, loosen strands, and mix with melted butter until coated.</li>
+                            <li>Mix filling: Combine ricotta and mozzarella in a bowl.</li>
+                            <li>Assemble: Melt 1 tbsp butter in a 9-inch pan. Add half the kataifi and press flat.</li>
+                            <li>Spread cheese filling on top, leaving a small border. Add remaining kataifi and press gently.</li>
+                            <li>Cook: Heat on medium for 5 minutes until bottom is golden. Flip onto a plate.</li>
+                            <li>Add 1 tbsp butter to pan, return knafeh, and cook another 5 minutes until golden.</li>
+                            <li>Pour cooled syrup over hot knafeh, garnish with pistachios, and serve warm.</li>
+                            </ul>
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/7XiDgUhmMIs?si=L82axkSBAhLlbGGY" target="_blank">
+                                <img src="images/kunafa.jpg" alt="Kunafa">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-block">
+                    <h3>Flan</h3>
+                    <div class="recipe-popup-layout">
+                        <div class="recipe-text">
+                            <h4>Ingredients</h4>
+                            <ul>
+                            <li>6 egg yolks</li>
+                            <li>2 whole eggs</li>
+                            <li>1 (12 oz) can evaporated milk</li>
+                            <li>1 (14 oz) can condensed milk</li>
+                            <li>1 teaspoon vanilla extract</li>
+                            <li>3/4 cup granulated sugar (or brown sugar)</li>
+                            </ul>
+
+                            <h4>Directions</h4>
+                            <ul>
+                            <li>Preheat oven to 350°F (177°C) or prepare a steamer.</li>
+                            <li>Caramelize the sugar over medium heat until dark amber, then remove from heat.</li>
+                            <li>Divide caramel into molds and tilt to coat the bottoms.</li>
+                            <li>Whisk egg yolks and whole eggs together.</li>
+                            <li>Add evaporated milk, condensed milk, and vanilla; whisk until smooth.</li>
+                            <li>Strain custard into the molds.</li>
+                            <li>Place molds in a baking pan and add hot water halfway up the sides.</li>
+                            <li>Bake for about 45 minutes until just set and slightly jiggly in the center.</li>
+                            <li>Or steam for 30 minutes over gentle simmer (cover molds with foil).</li>
+                            <li>Cool for about 30 minutes until no longer warm.</li>
+                            <li>Cover and refrigerate for a few hours before serving.</li>
+                            </ul>
+                            <p style="font-size: xx-small;">(Recipes by Nora, 2022)</p>
+                            <p style="font-size: xx-small;">Jessica. (2024, May 31). Mango mochi. U-Taste.<a href=https://u-taste.com/recipe/mango-mochi/>https://u-taste.com/recipe/mango-mochi/</a></p>
+                            <p style="font-size: xx-small;">Recipes by Nora. (2022, February 3). Oven-Baked Leche Flan Recipe | Easy Filipino Custard Dessert with Smooth Caramel [Video]. YouTube. <a href=https://www.youtube.com/watch?v=uCbGONXrV9U>https://www.youtube.com/watch?v=uCbGONXrV9U</a></p>
+            </div>    
+                        <div class="recipe-popup-img">
+                            <a href="https://youtu.be/uCbGONXrV9U?si=yoOun8gGY0X27I-a" target="_blank">
+                                <img src="images/flan.jpg" alt="Flan">
+                            </a>
+                        </div>
+                    </div>
+                </div>     
+        </div>       
+       </div>
+</section>
+
+
+  <div class="footer">
+    <h2>Contact us</h2>
+    <p>Email:<a href="mailto:202405307@student.polytechnic.bh">craveandcreate@gmail.com</a>  | Phone:12341234 </p>
+  </div>
+
+
+
+ <script src="signup.js"></script>
+
+</body>
+</html>
