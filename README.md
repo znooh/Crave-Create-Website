@@ -2,7 +2,7 @@
 
 A recipe website that allows users to explore and discover different recipes.
 
-# Live Website
+## Live Website
 
 [View Crave & Create](https://crave-and-create.onrender.com/)
 
