@@ -20,4 +20,4 @@ This is a group project developed as part of a university course.
 
 ## How to Run
 
-Open `index.html` in your web browser.
+Open `home.html` in your web browser.
