@@ -2,6 +2,10 @@
 
 A recipe website that allows users to explore and discover different recipes.
 
+## Project Type
+
+This is a group project developed as part of a university course.
+
 ## Technologies Used
 
 - HTML
@@ -10,9 +14,9 @@ A recipe website that allows users to explore and discover different recipes.
 
 ## Features
 
-- Browse recipes
+- Browse recipes by category
+- View recipes by type, such as beef or chicken
 - View recipe details
-- Explore different recipe categories
 
 ## How to Run
 
