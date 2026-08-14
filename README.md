@@ -2,6 +2,11 @@
 
 A recipe website that allows users to explore and discover different recipes.
 
+
+## Live Website
+
+[View Crave & Create](https://crave-and-create.onrender.com/)
+
 ## Project Type
 
 This is a group project developed as part of a university course.
