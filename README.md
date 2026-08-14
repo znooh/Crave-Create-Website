@@ -12,7 +12,7 @@ A recipe website that allows users to explore and discover different recipes.
 
 - Browse recipes
 - View recipe details
-- Search for recipes
+- Explore different recipe categories
 
 ## How to Run
 
