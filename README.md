@@ -23,5 +23,5 @@ This is a group project developed as part of a university course.
 - View recipe details
 
 ## How to Run
-
+click the live website link above or
 Open `home.html` in your web browser.
